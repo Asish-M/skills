@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Get-ChildItem -Recurse \"d:\\\\learning\\\\skill\" -File | ForEach-Object { $lines = \\(Get-Content $_.FullName | Measure-Object -Line\\).Lines; \"{0,5} lines  {1}\" -f $lines, $_.FullName })"
+    ]
+  }
+}
